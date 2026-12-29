@@ -1,0 +1,210 @@
+{
+ "problem": 534,
+ "limit": 100000000,
+ "table_up_to": 10000000,
+ "exceptional_1e8": 386310,
+ "first_exceptional": 2431,
+ "decades": [
+  {
+   "N": 10,
+   "exceptional": 0,
+   "first": -1,
+   "jhist": [
+    9,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sum_f": 22,
+   "max_excess": 0,
+   "max_excess_N": 2,
+   "best_ratio": "1/1",
+   "best_ratio_N": 2,
+   "fnv1a64": "26b7e97c0733bd91"
+  },
+  {
+   "N": 100,
+   "exceptional": 0,
+   "first": -1,
+   "jhist": [
+    99,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sum_f": 1691,
+   "max_excess": 0,
+   "max_excess_N": 2,
+   "best_ratio": "1/1",
+   "best_ratio_N": 2,
+   "fnv1a64": "a881d672674f94e6"
+  },
+  {
+   "N": 1000,
+   "exceptional": 0,
+   "first": -1,
+   "jhist": [
+    999,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sum_f": 165280,
+   "max_excess": 0,
+   "max_excess_N": 2,
+   "best_ratio": "1/1",
+   "best_ratio_N": 2,
+   "fnv1a64": "2afd4a0775f65d19"
+  },
+  {
+   "N": 10000,
+   "exceptional": 22,
+   "first": 2431,
+   "jhist": [
+    9977,
+    0,
+    16,
+    6,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sum_f": 16507717,
+   "max_excess": 1,
+   "max_excess_N": 2431,
+   "best_ratio": "256/255",
+   "best_ratio_N": 2431,
+   "fnv1a64": "ec105fd7f94c9f8f"
+  },
+  {
+   "N": 100000,
+   "exceptional": 269,
+   "first": 2431,
+   "jhist": [
+    99730,
+    0,
+    204,
+    63,
+    2,
+    0,
+    0,
+    0
+   ],
+   "sum_f": 1650629100,
+   "max_excess": 12,
+   "max_excess_N": 75647,
+   "best_ratio": "256/255",
+   "best_ratio_N": 2431,
+   "fnv1a64": "90dec0c99e83d980"
+  },
+  {
+   "N": 1000000,
+   "exceptional": 3706,
+   "first": 2431,
+   "jhist": [
+    996293,
+    0,
+    2031,
+    1387,
+    288,
+    0,
+    0,
+    0
+   ],
+   "sum_f": 165061685725,
+   "max_excess": 181,
+   "max_excess_N": 980837,
+   "best_ratio": "256/255",
+   "best_ratio_N": 2431,
+   "fnv1a64": "be75735cdc6ce870"
+  },
+  {
+   "N": 10000000,
+   "exceptional": 37801,
+   "first": 2431,
+   "jhist": [
+    9962198,
+    0,
+    15866,
+    16783,
+    4972,
+    180,
+    0,
+    0
+   ],
+   "sum_f": 16505940454079,
+   "max_excess": 1879,
+   "max_excess_N": 9133267,
+   "best_ratio": "256/255",
+   "best_ratio_N": 2431,
+   "fnv1a64": "634cf7d9b5ceff62"
+  },
+  {
+   "N": 100000000,
+   "exceptional": 386310,
+   "first": 2431,
+   "jhist": [
+    99613689,
+    0,
+    146089,
+    162897,
+    66938,
+    10358,
+    28,
+    0
+   ],
+   "sum_f": 1650590982204234,
+   "max_excess": 19606,
+   "max_excess_N": 99989461,
+   "best_ratio": "256/255",
+   "best_ratio_N": 2431,
+   "fnv1a64": "da7fd9735fd180bb"
+  }
+ ],
+ "jhist_1e8_smallest_maximizer_N_ge_2": {
+  "1": 99613689,
+  "2": 0,
+  "3": 146089,
+  "4": 162897,
+  "5": 66938,
+  "6": 10358,
+  "7": 28,
+  "8": 0
+ },
+ "max_excess": {
+  "value": 19606,
+  "N": 99989461,
+  "f": 10529536,
+  "C1": 9089951,
+  "C2": 10509930,
+  "j": 3
+ },
+ "max_ratio_f_over_best_original": {
+  "value": "256/255",
+  "unique_N": 2431
+ },
+ "first_optimal_j": {
+  "3": 2431,
+  "4": 5005,
+  "5": 85085,
+  "6": 1616615,
+  "7": 37182145
+ },
+ "sum_f_1e8": 1650590982204234,
+ "fnv1a64_f_1e8": "da7fd9735fd180bb",
+ "prior_frontier": "own EPAD VERIFIED table N<=10^6 (c9f915, reviewed 2026-12-26): 3706 exceptional, first 2431",
+ "status": "finite partial census of a solved theorem; no complete solution, no prize"
+}
